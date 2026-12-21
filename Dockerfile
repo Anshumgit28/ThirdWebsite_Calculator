@@ -1,5 +1,7 @@
 FROM nginx:alpine
 
+LABEL org.opencontainers.image.source="https://github.com/Anshumgit28/ThirdWebsite_Calculator"
+
 WORKDIR /usr/share/nginx/html
 
 COPY index.html .
